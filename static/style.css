@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  text-align: center;
+}
+
+textarea {
+  width: 60%;
+  height: 120px;
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #0a66c2;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.safe {
+  color: green;
+}
+
+.suspicious {
+  color: orange;
+}
+
+.fraudulent {
+  color: red;
+}
+
+.container {
+  width: 70%;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.note {
+  font-size: 12px;
+  color: gray;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #084a94;
+}

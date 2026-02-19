@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CyberShield</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h2>CyberShield – AI Based Cyber Threat Detector</h2>
+<p>Enter a message or URL to check if it is Safe, Suspicious, or Fraudulent.</p>
+
+
+<form action="/predict" method="post">
+    <textarea name="text" placeholder="Example: Win free money now or Paste a Suspicious URL"></textarea>
+    <button type="submit">Check</button>
+</form>
+
+{% if result %}
+  <h3 class="{{ result|lower }}">Result: {{ result }}</h3>
+{% endif %}
+
+</body>
+</html>
